@@ -15,5 +15,6 @@ spec:
       containers:
       - name: static-app
         image: static-app
+        imagePullPolicy: Never
         ports:
         - containerPort: 80
